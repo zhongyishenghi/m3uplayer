@@ -1,0 +1,33 @@
+name: 功能建议
+description: 对播放器本身的功能提出建议
+title: "[建议] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **范围说明**：只接受播放器通用能力的建议。
+
+        - 不接受「内置 XX 源 / 增加 XX 频道 / 加台标库 / 支持 XX 加密接口」这类请求。
+        - 源码不公开，不提供代码贡献与 Pull Request。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      placeholder: "电视盒子上按返回键容易误退出播放器"
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 建议的做法
+    validations:
+      required: true
+
+  - type: textarea
+    id: alt
+    attributes:
+      label: 替代方案（可选）
+      description: 是否已有设置项可以满足你的需求？
