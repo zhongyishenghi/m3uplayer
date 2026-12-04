@@ -1,0 +1,56 @@
+name: 版权与内容投诉
+description: 权利人反映本项目材料涉嫌侵权
+title: "[版权投诉] "
+labels: [copyright]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先看 [COPYRIGHT.md](../../COPYRIGHT.md) 的处理说明。
+
+        - 只接受针对**本项目仓库内文件与发布页面**的投诉。
+        - **不要**在正文里粘贴源地址、频道清单、账号或密码；这类内容会被直接删除。
+        - 用户导入的源、第三方网站与其他 App 不在本项目控制范围内，请直接联系对应方。
+        - 安全漏洞请走私有报告，不要用这个模板。
+
+  - type: input
+    id: identity
+    attributes:
+      label: 你的身份
+      description: 权利人本人 / 授权代理人，以及你是谁
+      placeholder: "XX 电视台版权部 / 授权代理人 张三"
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: 联系邮箱
+      description: 仅用于回复处理进展，不会公开
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 被投诉的具体位置
+      description: 仓库里的文件路径或发布页面链接，越具体越好
+      placeholder: "README.md 第 X 节 / 发布页的某段文字"
+    validations:
+      required: true
+
+  - type: textarea
+    id: right
+    attributes:
+      label: 权利依据
+      description: 著作权登记、商标证书、授权书等，可简述关键信息
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 侵权说明
+      description: 哪部分内容、以什么方式侵害了哪项权利
+    validations:
+      required: true
