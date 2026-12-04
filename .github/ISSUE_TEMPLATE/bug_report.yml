@@ -1,0 +1,74 @@
+name: 问题反馈
+description: 报告 APK 本身的故障（崩溃、播放异常、界面问题等）
+title: "[问题] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **请先确认**：本应用不内置、不提供、不推荐任何直播源。
+
+        - 「某个源打不开 / 频道失效 / 求可用源 / 求订阅地址」不属于本项目的故障，这类 Issue 会被直接关闭。
+        - 台标来自你导入的源，台标不显示属源数据问题，不是应用故障。
+        - 第三方网站、第三方 App 的问题请找对应作者。
+
+  - type: input
+    id: version
+    attributes:
+      label: APK 版本
+      placeholder: "V1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备类型
+      options:
+        - 手机
+        - 平板
+        - 安卓 TV / 电视盒子
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: 系统版本与机型
+      placeholder: "Android 13，红米 Note 12"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 只描述应用本身的行为，不要粘贴源地址、订阅链接或频道清单。
+      placeholder: "打开设置页后按返回键，应用闪退"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expect
+    attributes:
+      label: 期望的行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开应用
+        2. 进入…… 
+        3. 点按…… 
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 补充信息（可选）
+      description: 截图、崩溃日志等。请自行打码其中的源地址、域名、账号等敏感信息。
