@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题
+    url: https://github.com/zhongyishenghi/m3uplayer/security/advisories/new
+    about: 漏洞请走私有报告，不要在公开 Issue 里披露细节
+  - name: 版权与内容投诉
+    url: https://github.com/zhongyishenghi/m3uplayer/blob/main/COPYRIGHT.md
+    about: 权利人请先走这里，不要向托管平台直接提交投诉
+  - name: 使用说明
+    url: https://github.com/zhongyishenghi/m3uplayer/blob/main/使用说明.md
+    about: 导入、推送、切换内核等用法先看这里
