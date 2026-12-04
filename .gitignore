@@ -1,0 +1,18 @@
+# 发布仓库兜底：只应包含文档与 APK，任何源码/凭据文件都不许进来
+*.jks
+*.keystore
+keystore/
+local.properties
+*.kt
+*.java
+*.kts
+*.gradle
+app/
+gradle/
+build/
+.gradle/
+*_backup*/
+epg*
+*.webp
+*.png
+*.txt.bak
